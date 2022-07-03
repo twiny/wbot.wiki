@@ -3,13 +3,13 @@
 A configurable, thread-safe web crawler, provides a minimal interface for crawling and downloading web pages.
 
 - API
-  - Interfaces
-  - Functions
+  - [Interfaces](#Interfaces)
+  - [Functions](#Functions)
 
 - Example
-  - Install
-  - example: default options
-  - example: bbolt store & queue
+  - [Install](#Install)
+  - example: [default options](#Example1)
+  - example: [bbolt store & queue](#Example2)
 
 ### API
 
@@ -74,7 +74,7 @@ requires Go1.18
 
 `go get github.com/twiny/wbot`
 
-#### Example 1:
+#### Example1:
 ```go
 package main
 
@@ -120,7 +120,7 @@ func main() {
 }
 ```
 
-#### Example 2:
+#### Example2:
 
 ```go
 package main
